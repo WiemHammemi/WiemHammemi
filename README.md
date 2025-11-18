@@ -4,7 +4,7 @@
 
 <div align="center">
   
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://wiem-hammami-porftolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://wiem-hammami.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wiem-hammami-16aa26254/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wiiem.hammami@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WiemHammemi)
@@ -190,7 +190,7 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://wiem-hammami-porftolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://wiem-hammami.vercel.app/)
 
 **📧 Email:** wiiem.hammami@gmail.com | **📱 Phone:** +216 55 714 391 | **📍 Location:** Mourouj 3, Ben Arous, Tunisia
 
@@ -198,12 +198,6 @@ I'm always open to discussing new projects, creative ideas, or opportunities to 
 
 ---
 
-<div align="center">
-  
-### ⭐️ From [WiemHammemi](https://github.com/WiemHammemi)
 
-**"Code is like humor. When you have to explain it, it's bad!"** 💻✨
-
-</div>
 
 
